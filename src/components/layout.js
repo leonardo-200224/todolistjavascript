@@ -11,6 +11,12 @@ const views = [
     route: "#users",
     role: ["admin"],
     icon: ""
+  },
+  {
+    name: "example",
+    route: "#example",
+    role: ["user"],
+    icon: ""
   }
 ]
 
@@ -37,7 +43,7 @@ export default function layout() {
         <button class="bg-orange-200 p-2 rounded-full cursor-pointer">
           User
         </button>
-        <button class="bg-cyan-200 p-2 rounded-full cursor-pointer">Logout</button>
+        <button class="bg-cyan-200 p-2 rounded-full cursor-pointer" id="logout">Logout</button>
       </header>
       <section class="grid grid-cols-8">
         <sidebar class="bg-sky-600 min-h-screen col-span-1">

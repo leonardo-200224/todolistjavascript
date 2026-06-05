@@ -13,11 +13,10 @@ export async function loginController(){
         }
 
         const userData = await loginFunction(username, password)
-        console.log("data", userData);
         
         if(userData){
             localStorage.setItem("user", JSON.stringify(userData[0]))
-            window.location.href = "#home"
+            window.location = "/home"
         }else{
             alert("User or password are wrong!!!")
         }

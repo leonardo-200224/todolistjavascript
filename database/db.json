@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": "1",
+      "id": "a",
       "username": "juancho.rois",
       "email": "juan@mail.com",
       "password": "juancho",
@@ -9,7 +9,7 @@
       "role": "admin"
     },
     {
-      "id": "2",
+      "id": "b",
       "username": "luisita.rose",
       "email": "luisita@mail.com",
       "password": "luisita",
@@ -17,7 +17,7 @@
       "role": "user"
     },
     {
-      "id": "3",
+      "id": "c",
       "username": "pedrito.perez",
       "email": "pedrito@mail.com",
       "password": "pedrito",
@@ -26,7 +26,41 @@
     }
   ],
   "todo_list": [
-
+    {
+      "userId": "b",
+      "id": "a",
+      "title": "ejemplo",
+      "description": "ejemplo de texto largo",
+      "status": "initial"
+    },
+    {
+      "userId": "b",
+      "id": "b",
+      "title": "ejemplo2",
+      "description": "ejemplo de texto largo2",
+      "status": "process"
+    },
+    {
+      "userId": "b",
+      "id": "c",
+      "title": "ejemplo3",
+      "description": "ejemplo de texto largo3",
+      "status": "completed"
+    },
+    {
+      "userId": "c",
+      "id": "a",
+      "title": "ejemplo",
+      "description": "ejemplo de texto largo",
+      "status": "initial"
+    },
+    {
+      "userId": "c",
+      "id": "b",
+      "title": "ejemplo2",
+      "description": "ejemplo de texto largo2",
+      "status": "process"
+    }
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }
