@@ -1,27 +1,27 @@
-# 📝 Todo App - Vanilla JS
+#  Todo App - Vanilla JS
 
-## 🎯 Objetivo
+##  Objetivo
 
 Desarrollar una aplicación de gestión de tareas utilizando **JavaScript Vanilla**, aplicando consumo de APIs con `fetch`, manejo de `localStorage`, filtros con `query params` y arquitectura basada en vistas y controladores.
 
 ---
 
-# 👥 Roles
+#  Roles
 
-## 🔴 Admin
+##  Admin
 - Ver todas las tareas
 - Filtrar tareas
 - Cambiar estados
 - Eliminar tareas
 
-## 🔵 User
+##  User
 - Ver únicamente sus tareas
 - Crear tareas
 - Editar sus tareas
 
 ---
 
-# 🔐 Autenticación
+#  Autenticación
 
 Implementar login utilizando los usuarios del `db.json`.
 
@@ -32,7 +32,7 @@ Implementar login utilizando los usuarios del `db.json`.
 
 ---
 
-# 📋 Gestión de tareas
+#  Gestión de tareas
 
 Cada tarea contiene:
 
@@ -52,7 +52,7 @@ Cada tarea contiene:
 - process
 - completed
 
-### 🔎 Filtros
+###  Filtros
 
 Implementar filtros utilizando query params.
 
@@ -63,8 +63,7 @@ Implementar filtros utilizando query params.
 /dashboard.html?user=2
 ```
 
-### 🌐 API
-
+### API
 Consumir la API usando fetch.
 
 Endpoints:
@@ -109,7 +108,7 @@ DELETE /todo_list/:id
 └── vite.config.js
 ```
 
-### 🎨 Interfaz
+###  Interfaz
 La aplicación debe ser:
 
 - Intuitiva
@@ -117,7 +116,7 @@ La aplicación debe ser:
 - Profesional
 - Fácil de navegar
 
-### ✅ Requisitos técnicos
+###  Requisitos técnicos
 - Fetch API
 - LocalStorage
 - Query Params
